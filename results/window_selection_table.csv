@@ -1,0 +1,17 @@
+p,n0,k,design_scenario,statistic,critical_value,first_window_power,required_windows_for_beta,required_observations_for_beta
+10,500,75,Global_1.50,Bhattacharyya,12.199105344861602,0.69,2.0,150.0
+10,500,50,Global_1.50,Bhattacharyya,12.795225455273046,0.162,14.0,700.0
+10,500,30,Global_1.50,Bhattacharyya,14.674991404542624,0.002,1151.0,34530.0
+10,500,20,Global_1.50,Bhattacharyya,17.111798056649892,0.0,inf,inf
+10,500,75,Global_1.50,Jeffreys,105.65553047951393,0.686,2.0,150.0
+10,500,50,Global_1.50,Jeffreys,117.63950535296503,0.104,21.0,1050.0
+10,500,20,Global_1.50,Jeffreys,254.5113803946026,0.0,inf,inf
+10,500,30,Global_1.50,Jeffreys,158.6597902964049,0.0,inf,inf
+10,500,75,Global_1.50,KL_forward,61.61956108467324,0.004,575.0,43125.0
+10,500,20,Global_1.50,KL_forward,209.60515977338935,0.0,inf,inf
+10,500,30,Global_1.50,KL_forward,116.150768125827,0.0,inf,inf
+10,500,50,Global_1.50,KL_forward,74.24941162060061,0.0,inf,inf
+10,500,75,Global_1.50,KL_reverse,46.166020932707525,0.984,1.0,75.0
+10,500,50,Global_1.50,KL_reverse,46.60829780957365,0.846,2.0,100.0
+10,500,30,Global_1.50,KL_reverse,47.98423139125866,0.484,4.0,120.0
+10,500,20,Global_1.50,KL_reverse,52.130643159887626,0.228,9.0,180.0
