@@ -1,0 +1,77 @@
+{
+  "EuStockMarkets": {
+    "n_tests": 156,
+    "alpha_per_test": 0.0003205128205128205,
+    "thresholds": {
+      "KL10": 21.35728995089854,
+      "KL01": 26.296066353532712,
+      "Jeffreys": 47.09622597457754,
+      "Bhattacharyya": 5.223228723039114
+    },
+    "alarm_summary": [
+      {
+        "statistic": "Bhattacharyya",
+        "first_alarm_date": "1992-03-24",
+        "n_alarms": 110
+      },
+      {
+        "statistic": "Jeffreys",
+        "first_alarm_date": "1992-03-24",
+        "n_alarms": 108
+      },
+      {
+        "statistic": "KL01",
+        "first_alarm_date": "1992-05-19",
+        "n_alarms": 75
+      },
+      {
+        "statistic": "KL10",
+        "first_alarm_date": "1992-03-24",
+        "n_alarms": 110
+      }
+    ]
+  },
+  "FF10": {
+    "n_tests": 127,
+    "alpha_per_test": 0.00039370078740157485,
+    "thresholds": {
+      "KL10": 63.01084550473285,
+      "KL01": 98.98487073784236,
+      "Jeffreys": 157.29693459054542,
+      "Bhattacharyya": 16.628214612580805
+    },
+    "alarm_summary": []
+  },
+  "GAFA": {
+    "n_tests": 96,
+    "alpha_per_test": 0.0005208333333333333,
+    "thresholds": {
+      "KL10": 18.747970291055324,
+      "KL01": 27.324572521516913,
+      "Jeffreys": 45.082271530387246,
+      "Bhattacharyya": 5.098400070295168
+    },
+    "alarm_summary": [
+      {
+        "statistic": "Bhattacharyya",
+        "first_alarm_date": "2015-03-13",
+        "n_alarms": 78
+      },
+      {
+        "statistic": "Jeffreys",
+        "first_alarm_date": "2015-03-13",
+        "n_alarms": 78
+      },
+      {
+        "statistic": "KL01",
+        "first_alarm_date": "2015-03-13",
+        "n_alarms": 73
+      },
+      {
+        "statistic": "KL10",
+        "first_alarm_date": "2015-03-13",
+        "n_alarms": 82
+      }
+    ]
+  }
+}

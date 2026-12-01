@@ -1,0 +1,233 @@
+{
+  "thresholds": {
+    "20": {
+      "KL10": 52.137908313267985,
+      "KL01": 228.9572337093835,
+      "Jeffreys": 278.7003584913753,
+      "Bhattacharyya": 17.464126569563298
+    },
+    "30": {
+      "KL10": 48.890229113498634,
+      "KL01": 112.93853238131997,
+      "Jeffreys": 157.41447990296416,
+      "Bhattacharyya": 14.78696731181878
+    },
+    "50": {
+      "KL10": 46.89046076005171,
+      "KL01": 74.36074864740617,
+      "Jeffreys": 119.84868414949239,
+      "Bhattacharyya": 13.006463425589597
+    },
+    "75": {
+      "KL10": 47.57592433155775,
+      "KL01": 61.44903813608716,
+      "Jeffreys": 107.47073510876523,
+      "Bhattacharyya": 12.44496619947724
+    }
+  },
+  "alpha_k": {
+    "20": 0.005,
+    "30": 0.0071428571428571435,
+    "50": 0.0125,
+    "75": 0.016666666666666666
+  },
+  "size_by_k": {
+    "20": {
+      "KL10": 0.005333333333333333,
+      "KL01": 0.0026666666666666666,
+      "Jeffreys": 0.0036666666666666666,
+      "Bhattacharyya": 0.004666666666666667
+    },
+    "30": {
+      "KL10": 0.01,
+      "KL01": 0.012666666666666666,
+      "Jeffreys": 0.014333333333333333,
+      "Bhattacharyya": 0.011333333333333334
+    },
+    "50": {
+      "KL10": 0.009666666666666667,
+      "KL01": 0.015333333333333332,
+      "Jeffreys": 0.013666666666666667,
+      "Bhattacharyya": 0.013
+    },
+    "75": {
+      "KL10": 0.014333333333333333,
+      "KL01": 0.017,
+      "Jeffreys": 0.016666666666666666,
+      "Bhattacharyya": 0.015
+    }
+  },
+  "power_k50": {
+    "Global_1.25": {
+      "KL10": 0.16766666666666666,
+      "KL01": 0.0006666666666666666,
+      "Jeffreys": 0.0033333333333333335,
+      "Bhattacharyya": 0.005666666666666667
+    },
+    "Global_1.50": {
+      "KL10": 0.848,
+      "KL01": 0.0003333333333333333,
+      "Jeffreys": 0.066,
+      "Bhattacharyya": 0.105
+    },
+    "Global_2.00": {
+      "KL10": 1.0,
+      "KL01": 0.005,
+      "Jeffreys": 0.9846666666666667,
+      "Bhattacharyya": 0.9896666666666667
+    },
+    "SingleSpike_2.00": {
+      "KL10": 0.17633333333333334,
+      "KL01": 0.012333333333333333,
+      "Jeffreys": 0.029,
+      "Bhattacharyya": 0.03766666666666667
+    },
+    "TwoSpike_2.00": {
+      "KL10": 0.485,
+      "KL01": 0.007333333333333333,
+      "Jeffreys": 0.07033333333333333,
+      "Bhattacharyya": 0.09333333333333334
+    },
+    "Balanced_2.00": {
+      "KL10": 0.3253333333333333,
+      "KL01": 0.10933333333333334,
+      "Jeffreys": 0.166,
+      "Bhattacharyya": 0.184
+    },
+    "DenseRotated": {
+      "KL10": 0.556,
+      "KL01": 0.051666666666666666,
+      "Jeffreys": 0.16533333333333333,
+      "Bhattacharyya": 0.207
+    },
+    "Global_0.67": {
+      "KL10": 0.4876666666666667,
+      "KL01": 0.8383333333333334,
+      "Jeffreys": 0.7996666666666666,
+      "Bhattacharyya": 0.8183333333333334
+    }
+  },
+  "delay_results": {
+    "Global_1.50": {
+      "KL10": {
+        "detection_probability": 1.0,
+        "mean_delay": 60.733333333333334
+      },
+      "KL01": {
+        "detection_probability": 0.0033333333333333335,
+        "mean_delay": 720.0
+      },
+      "Jeffreys": {
+        "detection_probability": 0.8226666666666667,
+        "mean_delay": 446.7990275526742
+      },
+      "Bhattacharyya": {
+        "detection_probability": 0.9153333333333333,
+        "mean_delay": 379.82520029133286
+      }
+    },
+    "SingleSpike_2.00": {
+      "KL10": {
+        "detection_probability": 0.976,
+        "mean_delay": 292.89617486338796
+      },
+      "KL01": {
+        "detection_probability": 0.262,
+        "mean_delay": 613.7404580152672
+      },
+      "Jeffreys": {
+        "detection_probability": 0.508,
+        "mean_delay": 575.0656167979002
+      },
+      "Bhattacharyya": {
+        "detection_probability": 0.5793333333333334,
+        "mean_delay": 548.1588032220943
+      }
+    },
+    "Balanced_2.00": {
+      "KL10": {
+        "detection_probability": 1.0,
+        "mean_delay": 160.56666666666666
+      },
+      "KL01": {
+        "detection_probability": 0.92,
+        "mean_delay": 382.57246376811594
+      },
+      "Jeffreys": {
+        "detection_probability": 0.9806666666666667,
+        "mean_delay": 293.09993201903467
+      },
+      "Bhattacharyya": {
+        "detection_probability": 0.9906666666666667,
+        "mean_delay": 275.57200538358006
+      }
+    },
+    "DenseRotated": {
+      "KL10": {
+        "detection_probability": 1.0,
+        "mean_delay": 92.3
+      },
+      "KL01": {
+        "detection_probability": 0.7186666666666667,
+        "mean_delay": 490.5380333951762
+      },
+      "Jeffreys": {
+        "detection_probability": 0.9826666666666667,
+        "mean_delay": 287.21166892808685
+      },
+      "Bhattacharyya": {
+        "detection_probability": 0.994,
+        "mean_delay": 237.45808182427902
+      }
+    },
+    "Global_0.67": {
+      "KL10": {
+        "detection_probability": 1.0,
+        "mean_delay": 105.86666666666666
+      },
+      "KL01": {
+        "detection_probability": 1.0,
+        "mean_delay": 60.56666666666667
+      },
+      "Jeffreys": {
+        "detection_probability": 1.0,
+        "mean_delay": 63.3
+      },
+      "Bhattacharyya": {
+        "detection_probability": 1.0,
+        "mean_delay": 61.93333333333333
+      }
+    }
+  },
+  "eig_dense": [
+    1.75,
+    1.6222222222222222,
+    1.4944444444444445,
+    1.3666666666666667,
+    1.238888888888889,
+    1.1111111111111112,
+    0.9833333333333334,
+    0.8555555555555556,
+    0.7277777777777779,
+    0.6
+  ],
+  "settings": {
+    "B_BOOT": 3000,
+    "R_MC": 3000,
+    "R_DELAY": 1500,
+    "MAX_POST_WINDOWS": 25,
+    "ALPHA_FWER": 0.05,
+    "NMAX": 200,
+    "RIDGE": 0.02,
+    "P": 10,
+    "N0": 500,
+    "K_MAIN": 50,
+    "K_VALUES": [
+      20,
+      30,
+      50,
+      75
+    ],
+    "SEED": 20260520
+  }
+}
